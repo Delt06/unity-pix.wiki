@@ -13,7 +13,7 @@
 
 ### Scene View
 
-In the **Scene View** window, find the PIX tools overlay and click the button on it:
+In the **Scene View** window, find the PIX tools overlay and click the button in it:
 
 ![PIX button](https://github.com/user-attachments/assets/f4c77e36-fa54-4679-8c62-fb5a9da2465a)
 
